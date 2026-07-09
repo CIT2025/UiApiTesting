@@ -1,0 +1,219 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\svena\\OneDrive\\Desktop\\Moq-Practice-Solutions\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D35CBC87-8301-4BA2-ADF0-665160F502CC}|TestingApplication\\Testing.Test\\Testing.Test.csproj|c:\\users\\svena\\onedrive\\desktop\\moq-practice-solutions\\testingapplication\\testing.test\\taskmanagertests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D35CBC87-8301-4BA2-ADF0-665160F502CC}|TestingApplication\\Testing.Test\\Testing.Test.csproj|solutionrelative:testingapplication\\testing.test\\taskmanagertests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EFEB7FB6-446B-4153-A6E0-5116A933CB0E}|TestingApplication\\Testing.Domain\\Testing.Domain.csproj|c:\\users\\svena\\onedrive\\desktop\\moq-practice-solutions\\testingapplication\\testing.domain\\interfaces\\ui\\idashboardpage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EFEB7FB6-446B-4153-A6E0-5116A933CB0E}|TestingApplication\\Testing.Domain\\Testing.Domain.csproj|solutionrelative:testingapplication\\testing.domain\\interfaces\\ui\\idashboardpage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EFEB7FB6-446B-4153-A6E0-5116A933CB0E}|TestingApplication\\Testing.Domain\\Testing.Domain.csproj|c:\\users\\svena\\onedrive\\desktop\\moq-practice-solutions\\testingapplication\\testing.domain\\interfaces\\ui\\iloginpage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EFEB7FB6-446B-4153-A6E0-5116A933CB0E}|TestingApplication\\Testing.Domain\\Testing.Domain.csproj|solutionrelative:testingapplication\\testing.domain\\interfaces\\ui\\iloginpage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EFEB7FB6-446B-4153-A6E0-5116A933CB0E}|TestingApplication\\Testing.Domain\\Testing.Domain.csproj|c:\\users\\svena\\onedrive\\desktop\\moq-practice-solutions\\testingapplication\\testing.domain\\interfaces\\ui\\iprofilepage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EFEB7FB6-446B-4153-A6E0-5116A933CB0E}|TestingApplication\\Testing.Domain\\Testing.Domain.csproj|solutionrelative:testingapplication\\testing.domain\\interfaces\\ui\\iprofilepage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EFEB7FB6-446B-4153-A6E0-5116A933CB0E}|TestingApplication\\Testing.Domain\\Testing.Domain.csproj|c:\\users\\svena\\onedrive\\desktop\\moq-practice-solutions\\testingapplication\\testing.domain\\interfaces\\ui\\itaskdetailspage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EFEB7FB6-446B-4153-A6E0-5116A933CB0E}|TestingApplication\\Testing.Domain\\Testing.Domain.csproj|solutionrelative:testingapplication\\testing.domain\\interfaces\\ui\\itaskdetailspage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EFEB7FB6-446B-4153-A6E0-5116A933CB0E}|TestingApplication\\Testing.Domain\\Testing.Domain.csproj|c:\\users\\svena\\onedrive\\desktop\\moq-practice-solutions\\testingapplication\\testing.domain\\interfaces\\ui\\itasklistpage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EFEB7FB6-446B-4153-A6E0-5116A933CB0E}|TestingApplication\\Testing.Domain\\Testing.Domain.csproj|solutionrelative:testingapplication\\testing.domain\\interfaces\\ui\\itasklistpage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EFEB7FB6-446B-4153-A6E0-5116A933CB0E}|TestingApplication\\Testing.Domain\\Testing.Domain.csproj|c:\\users\\svena\\onedrive\\desktop\\moq-practice-solutions\\testingapplication\\testing.domain\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EFEB7FB6-446B-4153-A6E0-5116A933CB0E}|TestingApplication\\Testing.Domain\\Testing.Domain.csproj|solutionrelative:testingapplication\\testing.domain\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EFEB7FB6-446B-4153-A6E0-5116A933CB0E}|TestingApplication\\Testing.Domain\\Testing.Domain.csproj|c:\\users\\svena\\onedrive\\desktop\\moq-practice-solutions\\testingapplication\\testing.domain\\models\\task.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EFEB7FB6-446B-4153-A6E0-5116A933CB0E}|TestingApplication\\Testing.Domain\\Testing.Domain.csproj|solutionrelative:testingapplication\\testing.domain\\models\\task.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EFEB7FB6-446B-4153-A6E0-5116A933CB0E}|TestingApplication\\Testing.Domain\\Testing.Domain.csproj|c:\\users\\svena\\onedrive\\desktop\\moq-practice-solutions\\testingapplication\\testing.domain\\models\\taskrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EFEB7FB6-446B-4153-A6E0-5116A933CB0E}|TestingApplication\\Testing.Domain\\Testing.Domain.csproj|solutionrelative:testingapplication\\testing.domain\\models\\taskrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EFEB7FB6-446B-4153-A6E0-5116A933CB0E}|TestingApplication\\Testing.Domain\\Testing.Domain.csproj|c:\\users\\svena\\onedrive\\desktop\\moq-practice-solutions\\testingapplication\\testing.domain\\interfaces\\api\\iusersapiclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EFEB7FB6-446B-4153-A6E0-5116A933CB0E}|TestingApplication\\Testing.Domain\\Testing.Domain.csproj|solutionrelative:testingapplication\\testing.domain\\interfaces\\api\\iusersapiclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EFEB7FB6-446B-4153-A6E0-5116A933CB0E}|TestingApplication\\Testing.Domain\\Testing.Domain.csproj|c:\\users\\svena\\onedrive\\desktop\\moq-practice-solutions\\testingapplication\\testing.domain\\interfaces\\api\\itasksapiclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EFEB7FB6-446B-4153-A6E0-5116A933CB0E}|TestingApplication\\Testing.Domain\\Testing.Domain.csproj|solutionrelative:testingapplication\\testing.domain\\interfaces\\api\\itasksapiclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e1b7d1f8-9b3c-49b1-8f4f-bfc63a88835d}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "TaskManagerTests.cs",
+              "DocumentMoniker": "C:\\Users\\svena\\OneDrive\\Desktop\\Moq-Practice-Solutions\\TestingApplication\\Testing.Test\\TaskManagerTests.cs",
+              "RelativeDocumentMoniker": "TestingApplication\\Testing.Test\\TaskManagerTests.cs",
+              "ToolTip": "C:\\Users\\svena\\OneDrive\\Desktop\\Moq-Practice-Solutions\\TestingApplication\\Testing.Test\\TaskManagerTests.cs",
+              "RelativeToolTip": "TestingApplication\\Testing.Test\\TaskManagerTests.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-09T02:50:20.919Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ITaskListPage.cs",
+              "DocumentMoniker": "C:\\Users\\svena\\OneDrive\\Desktop\\Moq-Practice-Solutions\\TestingApplication\\Testing.Domain\\Interfaces\\UI\\ITaskListPage.cs",
+              "RelativeDocumentMoniker": "TestingApplication\\Testing.Domain\\Interfaces\\UI\\ITaskListPage.cs",
+              "ToolTip": "C:\\Users\\svena\\OneDrive\\Desktop\\Moq-Practice-Solutions\\TestingApplication\\Testing.Domain\\Interfaces\\UI\\ITaskListPage.cs",
+              "RelativeToolTip": "TestingApplication\\Testing.Domain\\Interfaces\\UI\\ITaskListPage.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-09T02:49:57.855Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ITaskDetailsPage.cs",
+              "DocumentMoniker": "C:\\Users\\svena\\OneDrive\\Desktop\\Moq-Practice-Solutions\\TestingApplication\\Testing.Domain\\Interfaces\\UI\\ITaskDetailsPage.cs",
+              "RelativeDocumentMoniker": "TestingApplication\\Testing.Domain\\Interfaces\\UI\\ITaskDetailsPage.cs",
+              "ToolTip": "C:\\Users\\svena\\OneDrive\\Desktop\\Moq-Practice-Solutions\\TestingApplication\\Testing.Domain\\Interfaces\\UI\\ITaskDetailsPage.cs",
+              "RelativeToolTip": "TestingApplication\\Testing.Domain\\Interfaces\\UI\\ITaskDetailsPage.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAYwCQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-09T02:49:44.891Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "IProfilePage.cs",
+              "DocumentMoniker": "C:\\Users\\svena\\OneDrive\\Desktop\\Moq-Practice-Solutions\\TestingApplication\\Testing.Domain\\Interfaces\\UI\\IProfilePage.cs",
+              "RelativeDocumentMoniker": "TestingApplication\\Testing.Domain\\Interfaces\\UI\\IProfilePage.cs",
+              "ToolTip": "C:\\Users\\svena\\OneDrive\\Desktop\\Moq-Practice-Solutions\\TestingApplication\\Testing.Domain\\Interfaces\\UI\\IProfilePage.cs",
+              "RelativeToolTip": "TestingApplication\\Testing.Domain\\Interfaces\\UI\\IProfilePage.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-09T02:49:33.353Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ILoginPage.cs",
+              "DocumentMoniker": "C:\\Users\\svena\\OneDrive\\Desktop\\Moq-Practice-Solutions\\TestingApplication\\Testing.Domain\\Interfaces\\UI\\ILoginPage.cs",
+              "RelativeDocumentMoniker": "TestingApplication\\Testing.Domain\\Interfaces\\UI\\ILoginPage.cs",
+              "ToolTip": "C:\\Users\\svena\\OneDrive\\Desktop\\Moq-Practice-Solutions\\TestingApplication\\Testing.Domain\\Interfaces\\UI\\ILoginPage.cs",
+              "RelativeToolTip": "TestingApplication\\Testing.Domain\\Interfaces\\UI\\ILoginPage.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAYwCAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-09T02:49:21.98Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "IDashboardPage.cs",
+              "DocumentMoniker": "C:\\Users\\svena\\OneDrive\\Desktop\\Moq-Practice-Solutions\\TestingApplication\\Testing.Domain\\Interfaces\\UI\\IDashboardPage.cs",
+              "RelativeDocumentMoniker": "TestingApplication\\Testing.Domain\\Interfaces\\UI\\IDashboardPage.cs",
+              "ToolTip": "C:\\Users\\svena\\OneDrive\\Desktop\\Moq-Practice-Solutions\\TestingApplication\\Testing.Domain\\Interfaces\\UI\\IDashboardPage.cs",
+              "RelativeToolTip": "TestingApplication\\Testing.Domain\\Interfaces\\UI\\IDashboardPage.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAYwB4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-09T02:49:08.425Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\svena\\OneDrive\\Desktop\\Moq-Practice-Solutions\\TestingApplication\\Testing.Domain\\Models\\User.cs",
+              "RelativeDocumentMoniker": "TestingApplication\\Testing.Domain\\Models\\User.cs",
+              "ToolTip": "C:\\Users\\svena\\OneDrive\\Desktop\\Moq-Practice-Solutions\\TestingApplication\\Testing.Domain\\Models\\User.cs",
+              "RelativeToolTip": "TestingApplication\\Testing.Domain\\Models\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-09T02:48:29.786Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "TaskRequest.cs",
+              "DocumentMoniker": "C:\\Users\\svena\\OneDrive\\Desktop\\Moq-Practice-Solutions\\TestingApplication\\Testing.Domain\\Models\\TaskRequest.cs",
+              "RelativeDocumentMoniker": "TestingApplication\\Testing.Domain\\Models\\TaskRequest.cs",
+              "ToolTip": "C:\\Users\\svena\\OneDrive\\Desktop\\Moq-Practice-Solutions\\TestingApplication\\Testing.Domain\\Models\\TaskRequest.cs",
+              "RelativeToolTip": "TestingApplication\\Testing.Domain\\Models\\TaskRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-09T02:48:18.322Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Task.cs",
+              "DocumentMoniker": "C:\\Users\\svena\\OneDrive\\Desktop\\Moq-Practice-Solutions\\TestingApplication\\Testing.Domain\\Models\\Task.cs",
+              "RelativeDocumentMoniker": "TestingApplication\\Testing.Domain\\Models\\Task.cs",
+              "ToolTip": "C:\\Users\\svena\\OneDrive\\Desktop\\Moq-Practice-Solutions\\TestingApplication\\Testing.Domain\\Models\\Task.cs",
+              "RelativeToolTip": "TestingApplication\\Testing.Domain\\Models\\Task.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAYwB4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-09T02:48:07.278Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "IUsersApiClient.cs",
+              "DocumentMoniker": "C:\\Users\\svena\\OneDrive\\Desktop\\Moq-Practice-Solutions\\TestingApplication\\Testing.Domain\\Interfaces\\API\\IUsersApiClient.cs",
+              "RelativeDocumentMoniker": "TestingApplication\\Testing.Domain\\Interfaces\\API\\IUsersApiClient.cs",
+              "ToolTip": "C:\\Users\\svena\\OneDrive\\Desktop\\Moq-Practice-Solutions\\TestingApplication\\Testing.Domain\\Interfaces\\API\\IUsersApiClient.cs",
+              "RelativeToolTip": "TestingApplication\\Testing.Domain\\Interfaces\\API\\IUsersApiClient.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-09T02:48:54.62Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ITasksApiClient.cs",
+              "DocumentMoniker": "C:\\Users\\svena\\OneDrive\\Desktop\\Moq-Practice-Solutions\\TestingApplication\\Testing.Domain\\Interfaces\\API\\ITasksApiClient.cs",
+              "RelativeDocumentMoniker": "TestingApplication\\Testing.Domain\\Interfaces\\API\\ITasksApiClient.cs",
+              "ToolTip": "C:\\Users\\svena\\OneDrive\\Desktop\\Moq-Practice-Solutions\\TestingApplication\\Testing.Domain\\Interfaces\\API\\ITasksApiClient.cs",
+              "RelativeToolTip": "TestingApplication\\Testing.Domain\\Interfaces\\API\\ITasksApiClient.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAYwCUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-09T02:48:39.744Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

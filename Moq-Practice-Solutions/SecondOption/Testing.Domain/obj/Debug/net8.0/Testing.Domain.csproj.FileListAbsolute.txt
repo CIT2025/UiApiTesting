@@ -1,0 +1,11 @@
+C:\Users\svena\OneDrive\Desktop\Moq-Practice-Solutions\SecondOption\Testing.Domain\bin\Debug\net8.0\Testing.Domain.deps.json
+C:\Users\svena\OneDrive\Desktop\Moq-Practice-Solutions\SecondOption\Testing.Domain\bin\Debug\net8.0\Testing.Domain.dll
+C:\Users\svena\OneDrive\Desktop\Moq-Practice-Solutions\SecondOption\Testing.Domain\bin\Debug\net8.0\Testing.Domain.pdb
+C:\Users\svena\OneDrive\Desktop\Moq-Practice-Solutions\SecondOption\Testing.Domain\obj\Debug\net8.0\Testing.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\svena\OneDrive\Desktop\Moq-Practice-Solutions\SecondOption\Testing.Domain\obj\Debug\net8.0\Testing.Domain.AssemblyInfoInputs.cache
+C:\Users\svena\OneDrive\Desktop\Moq-Practice-Solutions\SecondOption\Testing.Domain\obj\Debug\net8.0\Testing.Domain.AssemblyInfo.cs
+C:\Users\svena\OneDrive\Desktop\Moq-Practice-Solutions\SecondOption\Testing.Domain\obj\Debug\net8.0\Testing.Domain.csproj.CoreCompileInputs.cache
+C:\Users\svena\OneDrive\Desktop\Moq-Practice-Solutions\SecondOption\Testing.Domain\obj\Debug\net8.0\Testing.Domain.dll
+C:\Users\svena\OneDrive\Desktop\Moq-Practice-Solutions\SecondOption\Testing.Domain\obj\Debug\net8.0\refint\Testing.Domain.dll
+C:\Users\svena\OneDrive\Desktop\Moq-Practice-Solutions\SecondOption\Testing.Domain\obj\Debug\net8.0\Testing.Domain.pdb
+C:\Users\svena\OneDrive\Desktop\Moq-Practice-Solutions\SecondOption\Testing.Domain\obj\Debug\net8.0\ref\Testing.Domain.dll

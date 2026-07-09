@@ -1,0 +1,26 @@
+<Solution>
+  <Folder Name="/FifthOption/">
+    <Project Path="FifthOption/Testing.Domain/Testing.Domain.csproj" Id="e6a7cd78-6343-4864-a331-4390071d7456" />
+    <Project Path="FifthOption/Testing.Test/Testing.Test.csproj" Id="fb21130b-3e84-4a26-8ec0-cac180fe86c8" />
+  </Folder>
+  <Folder Name="/FirstOption/">
+    <Project Path="FirstOption/Testing.Domain/Testing.Domain.csproj" Id="f6dcfd66-a57a-42eb-8924-c2d4d6bbf961" />
+    <Project Path="FirstOption/Testing.Test/Testing.Test.csproj" Id="631a86c1-0bdd-4abe-87b5-46792fa041dd" />
+  </Folder>
+  <Folder Name="/FourthOption/">
+    <Project Path="FourthOption/Testing.Domain/Testing.Domain.csproj" Id="4535cc08-728a-4878-a506-ec8e18648854" />
+    <Project Path="FourthOption/Testing.Test/Testing.Test.csproj" Id="4598748f-2c3c-4b38-9fc9-ecfee9d44f3f" />
+  </Folder>
+  <Folder Name="/SecondOption/">
+    <Project Path="SecondOption/Testing.Domain/Testing.Domain.csproj" Id="1e61a306-3769-4a5e-be7d-b3929e0a2bef" />
+    <Project Path="SecondOption/Testing.Test/Testing.Test.csproj" Id="184a4922-f3ce-49c9-80db-ccb5a99bc9f5" />
+  </Folder>
+  <Folder Name="/TestApplication/">
+    <Project Path="TestingApplication/Testing.Domain/Testing.Domain.csproj" Id="efeb7fb6-446b-4153-a6e0-5116a933cb0e" />
+    <Project Path="TestingApplication/Testing.Test/Testing.Test.csproj" Id="d35cbc87-8301-4ba2-adf0-665160f502cc" />
+  </Folder>
+  <Folder Name="/ThirdOption/">
+    <Project Path="ThirdOption/Testing.Domain/Testing.Domain.csproj" Id="ca1d9a16-a842-4cc9-ab91-12e06619813e" />
+    <Project Path="ThirdOption/Testing.Test/Testing.Test.csproj" Id="3ae280c6-8fab-438e-8ff6-68590b27706a" />
+  </Folder>
+</Solution>
